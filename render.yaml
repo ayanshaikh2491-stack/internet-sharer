@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: internet-sharer-relay
+    env: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python relay_server.py
+    plan: free
